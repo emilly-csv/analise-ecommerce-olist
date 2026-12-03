@@ -5,18 +5,19 @@ Este projeto tem como objetivo analisar dados públicos de um e-commerce brasile
  
 ## 2. Fonte de dados 
 
-Os dados utilizados neste projeto foram obtidos no Kaggle, a partir do conjunto de dados Brazilian E-Commerce Public Dataset by Olist.
+Os dados utilizados neste projeto foram obtidos no Kaggle, a partir do conjunto de dados Brazilian E-Commerce Public Dataset by Olist.  
+
 Fonte: [Brazilian E-Commerce Public Dataset by Olist - Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). 
 
 O conjunto de dados contém informações sobre pedidos, clientes, produtos, pagamentos e avaliações. Para este projeto, foram selecionadas as bases mais relevantes para o escopo da análise.
 As bases utilizadas foram:
 
--  olist_customers_dataset.csv - informações sobre os clientes. 
--  olist_order_items_dataset.csv - informações sobre os itens dos pedidos, incluindo preços e identificadores dos produtos.
--  olist_order_payments_dataset.csv - formas de pagamento utilizadas e valores pagos.
--  olist_order_reviews_dataset.csv - avaliações realizadas pelos clientes e suas respectivas notas.
--  olist_orders_dataset.csv -  informações sobre os pedidos, incluindo status e datas das etapas de entrega.
--  olist_products_dataset.csv - informações sobre os produtos, incluindo categorias e dimensões.
+-  _olist_customers_dataset.csv_ - informações sobre os clientes. 
+-  _olist_order_items_dataset.csv_ - informações sobre os itens dos pedidos, incluindo preços e identificadores dos produtos.
+-  _olist_order_payments_dataset.csv_ - formas de pagamento utilizadas e valores pagos.
+-  _olist_order_reviews_dataset.csv_ - avaliações realizadas pelos clientes e suas respectivas notas.
+-  _olist_orders_dataset.csv_ -  informações sobre os pedidos, incluindo status e datas das etapas de entrega.
+-  _olist_products_dataset.csv_ - informações sobre os produtos, incluindo categorias e dimensões.
 
 ## 3. Ferramentas utilizadas
 
@@ -139,9 +140,9 @@ Esses resultados podem auxiliar na identificação de oportunidades de melhoria,
 
 Para visualizar o projeto, acesse o repositório no GitHub e baixe o arquivo Excel disponibilizado na seção de arquivos do repositório.
 
-1 - Acesse o repositório.
-2 - Baixe o arquivo .xlsx do projeto.
-3 - Abra o arquivo no Microsoft Excel.
+1 - Acesse o repositório.  
+2 - Baixe o arquivo .xlsx do projeto.  
+3 - Abra o arquivo no Microsoft Excel.  
 4 - Utilize o menu de navegação para acessar os dashboards disponíveis.
 
 Requisitos: Microsoft Excel com suporte ao Power Query, Power Pivot e aos recursos utilizados no arquivo.
@@ -158,3 +159,11 @@ O desenvolvimento deste projeto permitiu aprofundar meus conhecimentos em ferram
 - Comunicação dos resultados por meio de gráficos e indicadores.
 
 Este projeto contribuiu para consolidar conhecimentos técnicos e aplicar, na prática, diferentes etapas de um processo de Análise de Dados.
+
+## 10 - Autoria e direitos autorais 
+
+Projeto desenvolvido para fins educacionais e de portfólio profissional.
+
+A reprodução deste trabalho como se fosse de autoria própria não é autorizada.
+
+**Fonte dos dados:** Olist — Kaggle.
